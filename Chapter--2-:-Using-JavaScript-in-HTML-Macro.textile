@@ -1,6 +1,0 @@
-To include JavaScript inside the HTML macro, ensure that HTML macro is enabled.
-
-* In Confluence Editor, click Insert > Other Macros, search for HTML macro, and insert it into the page
-
-
-  !C:\Users\pusingh\office\confluence\github\HTML_MACRO.JPG!
