@@ -1,0 +1,2 @@
+Confluence provides the ability to include JavaScript codes either inside the Custom HTML or HTML macro. 
+Applying the JavaScript inside the Custom HTML will enforce the script to be loaded site-wide. However, applying the JavaScript inside the HTML macro will only trigger the script on a specific page on which the macro is placed.
