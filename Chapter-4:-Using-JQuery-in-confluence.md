@@ -1,5 +1,5 @@
 JQuery is included in Confluence by default. Its methods can be accessed through AJS.$, which searches through the DOM
-As an example, to search for <p id="demo"> (i.e. a <p> tag with id demo), the following code can be used:
+As an example, to search for ```<p id="demo"> (i.e. a <p> tag with id demo)```, the following code can be used:
 
 `AJS.$("#demo");`
 
